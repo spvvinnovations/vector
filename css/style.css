@@ -326,3 +326,42 @@ textarea.form-control{min-height:120px;resize:vertical}
 .hs-copy h1{font-size:clamp(2.4rem,4.6vw,4rem)}
 @media(max-width:991px){.hs,.hs-inner{min-height:700px}.hs-inner{padding-top:48px;padding-bottom:120px}}
 @media(max-width:576px){.hs,.hs-inner{min-height:720px}}
+
+
+/* ===== Tech stack ===== */
+.ts-section{position:relative;overflow:hidden;padding:100px 0;background:#fff}
+.ts-marquee{margin:40px 0 44px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.ts-marquee-track{display:flex;gap:14px;width:max-content;margin:0;padding:6px 0;list-style:none;animation:tsMarquee 75s linear infinite}
+.ts-marquee:hover .ts-marquee-track{animation-play-state:paused}
+.ts-marquee li{display:flex;align-items:center;gap:10px;padding:12px 20px;border:1px solid var(--line);border-radius:40px;background:#f6faff;color:var(--navy);font-weight:700;font-size:.92rem;white-space:nowrap}
+.ts-marquee li svg{width:28px;height:28px;flex-shrink:0}
+.ts-marquee li i{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--cyan),#3b8de8);color:#fff;font-size:.9rem}
+.ts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ts-card{padding:26px;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 10px 30px rgba(11,42,91,.05);transition:transform .3s,box-shadow .3s,border-color .3s}
+.ts-card:hover{transform:translateY(-6px);border-color:#cfe59a;box-shadow:0 22px 45px rgba(11,42,91,.11)}
+.ts-card-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px}
+.ts-card-icon{flex-shrink:0;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--navy3));color:var(--cyan2);font-size:1.15rem}
+.ts-card h3{margin:0 0 4px;color:var(--navy);font-size:1.12rem;font-weight:800}
+.ts-card-head p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.5}
+.ts-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.ts-tile{display:flex;flex-direction:column;align-items:center;gap:9px;padding:16px 8px 13px;border:1px solid #e3ecf6;border-radius:16px;background:#f9fcff;text-align:center;transition:transform .2s,border-color .2s,background .2s}
+.ts-tile:hover{transform:translateY(-3px);border-color:#b6d6f7;background:#fff}
+.ts-tile svg{width:40px;height:40px}
+.ts-tile span{color:var(--navy);font-size:.8rem;font-weight:700;line-height:1.2}
+.ts-ai{grid-column:1/-1;border:0;background:linear-gradient(140deg,#0b2a5b 0%,#0f3570 55%,#164a96 100%);box-shadow:0 22px 50px rgba(11,42,91,.22)}
+.ts-ai:hover{border-color:transparent;box-shadow:0 26px 55px rgba(11,42,91,.3)}
+.ts-ai .ts-card-icon{background:linear-gradient(135deg,var(--cyan),#3b8de8);color:#fff}
+.ts-card.ts-ai h3{color:#fff}
+.ts-ai .ts-card-head p{color:#9fb2cf}
+.ts-ai-list{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.ts-ai-list li{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1px solid rgba(82,156,240,.16);border-radius:16px;background:rgba(255,255,255,.05);transition:background .2s,border-color .2s}
+.ts-ai-list li:hover{background:rgba(165,207,60,.1);border-color:rgba(82,156,240,.4)}
+.ts-ai-list i{flex-shrink:0;display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:rgba(165,207,60,.15);color:var(--cyan2);font-size:1.05rem}
+.ts-ai-list b{display:block;color:#fff;font-size:.98rem}
+.ts-ai-list span{display:block;margin-top:2px;color:#9fb2cf;font-size:.8rem;line-height:1.45}
+@keyframes tsMarquee{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 7px))}}
+.ts-cloud,.ts-wide{grid-column:1/-1}.ts-cloud .ts-tiles,.ts-wide .ts-tiles{grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}
+.ts-tile i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),#3b8de8);color:#fff;font-size:1.3rem}
+@media(max-width:991px){.ts-grid{grid-template-columns:1fr 1fr}.ts-test{grid-column:1/-1}.ts-ai-list{grid-template-columns:1fr 1fr}}
+@media(max-width:576px){.ts-section{padding:70px 0}.ts-grid{grid-template-columns:1fr}.ts-ai-list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ts-marquee-track{animation:none}}
