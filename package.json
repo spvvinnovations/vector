@@ -1,1 +1,11 @@
 
+{
+  "name": "vector",
+  "version": "1.0.0",
+  "description": "Vector application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
